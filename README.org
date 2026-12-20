@@ -23,6 +23,9 @@
    + Swiss Army Knife (Haskell)
      Currently in the AUR.
    + Slit Scan (C++)
+   + Powerdeck (Haskell)
+     Powerful application for Elgato's Strea Deck,
+     and supercedes the Python versions.
 ** Human Languages
    In (exponentially) descending order of expertise:
    + English
@@ -42,9 +45,9 @@
 ** Major Accomplishments
    (Ask me!)
    + Wrote OS from scratch for the Data General Nova 4X computer (18 at the time)
-   + Patent for a Fractal GUI Interface
-   + Multilateration Algorithm
-   + Mitchell Gravity Set
+   + Patent for a Fractal GUI Interface (1999)
+   + Multilateration Algorithm to track pallets on the workfloors of Daimler
+   + Mitchell Gravity Set, now 5th Generation
 ** Favorite Famous Fellows
    + Elon Musk
    + DT
