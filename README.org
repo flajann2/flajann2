@@ -24,7 +24,7 @@
      Currently in the AUR.
    + Slit Scan (C++)
    + Powerdeck (Haskell)
-     Powerful application for Elgato's Strem Deck,
+     Powerful application for Elgato's Stream Deck,
      and supercedes the Python versions.
 ** Human Languages
    In (exponentially) descending order of expertise:
